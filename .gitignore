@@ -1,0 +1,9 @@
+data/
+models/
+ldm/
+outputs/
+ucmerced_generated/
+ucmerced_generated1/
+ucmerced_output/
+run.txt
+.vscode/
